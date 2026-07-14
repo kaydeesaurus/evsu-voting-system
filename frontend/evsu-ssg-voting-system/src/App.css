@@ -1,0 +1,10 @@
+/* Toast stack: top-right, below the 64px header */
+[data-position="top-right"] {
+  position: fixed !important;
+  top: 72px !important;
+  right: 16px !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+  z-index: 9999 !important;
+}

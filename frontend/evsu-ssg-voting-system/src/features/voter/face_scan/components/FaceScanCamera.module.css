@@ -1,0 +1,127 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 280px;
+}
+
+.videoBox {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1;
+  background: #111827;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid #e5e7eb;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.oval {
+  width: 55%;
+  height: 70%;
+  border: 2px dashed rgba(255, 255, 255, 0.75);
+  border-radius: 50%;
+}
+
+.hint {
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  color: #6b7280;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.error {
+  color: #b42318;
+  font-size: 13px;
+  text-align: center;
+}
+
+.videoCapturing {
+  border-color: #800000;
+}
+
+.ovalPulse {
+  border-color: #fff;
+  animation: ovalPulse 1s ease-in-out infinite;
+}
+
+@keyframes ovalPulse {
+  0%,
+  100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.02);
+  }
+}
+
+.videoLoader {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #fff;
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.captureBtn {
+  width: 100%;
+  padding: 10px 16px;
+  background: #800000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Lexend Deca", sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.captureBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

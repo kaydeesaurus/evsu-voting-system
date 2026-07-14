@@ -1,0 +1,36 @@
+.adminLayout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+}
+
+.adminNavbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  border-bottom: 1px solid #ccc;
+  background-color: #fff;
+}
+
+.adminBody {
+  display: flex;
+  flex: 1;
+  margin-top: 60px; /* same as navbar */
+  height: calc(100vh - 60px);
+}
+
+.adminSidebar {
+  width: 220px;
+  background-color: #1f2937;
+  overflow-y: auto;
+}
+
+.adminContent {
+  flex: 1; 
+  padding: 20px 30px; /* top/bottom + side margins */
+  overflow-y: auto;
+  background-color: #f9fafb;
+}

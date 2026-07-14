@@ -1,0 +1,133 @@
+/* ============================================================
+   ElectionsList.module.css  –  Refined Institutional Theme
+   Uses Lexend Deca (replaces Rajdhani) + DM Sans
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* ---------- container ---------- */
+.container {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow-x: auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ---------- shared row layout ---------- */
+.headerRow,
+.row {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr 1fr 48px;
+  align-items: center;
+  padding: 0 24px;
+  gap: 12px;
+}
+
+.liveBadge {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #166534;
+  background: #ecfdf3;
+  padding: 2px 8px;
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+/* ---------- header row ---------- */
+.headerRow {
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.headerRow .col {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ---------- data row ---------- */
+.row {
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f3f4f6;
+  transition: background 0.15s;
+}
+
+.row:last-of-type {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: #fafafa;
+}
+
+/* ---------- col base ---------- */
+.col {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13.5px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+/* ---------- title cell ---------- */
+.titleCell {
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #111827;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- duration ---------- */
+.colDuration {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ---------- created by ---------- */
+.colCreatedBy {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* ---------- created at ---------- */
+.colCreatedAt {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* ---------- actions (right-aligned) ---------- */
+.colActions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ---------- pagination ---------- */
+.emptyState {
+  padding: 32px 24px;
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 18px 24px;
+  border-top: 1px solid #f3f4f6;
+}

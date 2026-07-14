@@ -1,0 +1,100 @@
+/* ============================================================
+   CandidateList.module.css  –  Refined Institutional Theme
+   Uses Lexend Deca + DM Sans
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+
+/* ---------- container ---------- */
+.container {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- table ---------- */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ---------- header ---------- */
+.headerRow {
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.th {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #9ca3af;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 12px 20px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.th:last-child {
+  width: 48px;
+}
+
+/* ---------- data rows ---------- */
+.row {
+  border-bottom: 1px solid #f3f4f6;
+  transition: background 0.15s;
+}
+
+.row:last-of-type {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: #fafafa;
+}
+
+/* ---------- cells ---------- */
+.td {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13.5px;
+  color: #374151;
+  padding: 15px 20px;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.tdId {
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #9ca3af;
+  letter-spacing: 0.04em;
+}
+
+.tdName {
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.tdPosition {
+  font-size: 13px;
+  color: #374151;
+}
+
+.tdParty {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.tdActions {
+  text-align: right;
+  padding-right: 16px;
+  width: 48px;
+}

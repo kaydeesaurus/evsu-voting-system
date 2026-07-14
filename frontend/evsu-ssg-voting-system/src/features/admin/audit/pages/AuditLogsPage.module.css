@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tabList {
+  flex-wrap: wrap;
+  --tab-border-color: #800000;
+}
+
+.tabs :global([data-active]) {
+  border-color: #800000;
+  color: #800000;
+}
+
+.tabs :global(.mantine-Tabs-tab:hover) {
+  background-color: #fff5f5;
+}
+
+.tabPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filtersRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filtersRow > * {
+  flex: 1;
+  min-width: 200px;
+  max-width: 320px;
+}

@@ -1,0 +1,23 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.filtersRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.searchField {
+  flex: 1;
+  min-width: 240px;
+  max-width: 480px;
+}
+
+.filtersRow > *:not(.searchField) {
+  flex: 0 1 220px;
+  min-width: 180px;
+}

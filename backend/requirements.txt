@@ -1,0 +1,14 @@
+Django>=6.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+django-extensions
+psycopg2-binary
+python-dotenv
+web3>=6.0.0
+py-solc-x>=2.0.0
+deepface>=0.0.93
+tf-keras>=2.20.0
+opencv-python-headless>=4.8.0
+numpy>=1.26.0
+Pillow>=10.0.0

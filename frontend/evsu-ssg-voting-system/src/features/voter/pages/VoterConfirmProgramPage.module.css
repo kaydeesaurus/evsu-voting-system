@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap");
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f5f7;
+  font-family: "DM Sans", sans-serif;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.blob1,
+.blob2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.blob1 {
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(128, 0, 0, 0.12) 0%, transparent 70%);
+  top: -120px;
+  left: -140px;
+}
+
+.blob2 {
+  width: 360px;
+  height: 360px;
+  background: radial-gradient(circle, rgba(128, 0, 0, 0.08) 0%, transparent 70%);
+  bottom: -100px;
+  right: -80px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 36px 40px 32px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.04),
+    0 8px 24px rgba(0, 0, 0, 0.08),
+    0 0 0 1px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6b7280;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.userLine {
+  font-size: 14px;
+  color: #374151;
+  margin: 0;
+}
+
+.userLine strong {
+  font-family: "Lexend Deca", sans-serif;
+  color: #111827;
+  font-weight: 600;
+}
+
+.formFields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.error {
+  color: #b91c1c;
+  font-size: 13px;
+  margin: 0;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.buttonRow button {
+  width: 100%;
+}
+
+.state {
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}

@@ -1,0 +1,149 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.stateBox {
+  width: 100%;
+  padding: 32px 28px;
+  text-align: center;
+  color: #6b7280;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.stateBoxError {
+  color: #b91c1c;
+}
+
+.positionTile {
+  width: 100%;
+  min-height: 120px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px 28px 28px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.scopeLabel {
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #800000;
+  margin: 0;
+}
+
+.positionTitle {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.candidateList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 4px;
+}
+
+.maxVotesHint {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.emptyPosition {
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.actionRow {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.actionPrimary {
+  flex: 2;
+  min-width: 0;
+}
+
+.actionSecondary {
+  flex: 1;
+  min-width: 0;
+}
+
+.actionPrimary button,
+.actionSecondary button {
+  width: 100%;
+  min-height: 48px;
+}
+
+@media (max-width: 768px) {
+  .positionTile {
+    padding: 18px 20px 22px;
+    min-height: 100px;
+  }
+
+  .positionTitle {
+    font-size: 1.2rem;
+  }
+
+  .wrapper {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .positionTile {
+    padding: 16px;
+    min-height: 88px;
+  }
+
+  .positionTitle {
+    font-size: 1.1rem;
+  }
+
+  .wrapper {
+    gap: 16px;
+  }
+
+  .candidateList {
+    gap: 10px;
+  }
+
+  .actionRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .actionPrimary,
+  .actionSecondary {
+    flex: none;
+    width: 100%;
+  }
+}

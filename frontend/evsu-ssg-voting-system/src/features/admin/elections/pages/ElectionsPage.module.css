@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* 👈 spacing between all children */
+}
+
+/* Optional: give a bit more breathing room to sections */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

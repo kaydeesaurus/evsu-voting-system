@@ -1,0 +1,27 @@
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dateRow {
+  display: flex;
+  gap: 16px;
+}
+
+.dateRow .mantine-DateTimePicker-root {
+  flex: 1;
+}
+
+.buttonRow {
+  display: flex;
+  align-items: center; /* vertically center error + button */
+  justify-content: flex-end;
+  gap: 16px; /* space between error and button */
+}
+
+/* Error message styling */
+.errorText {
+  color: red;
+  font-size: 0.9rem;
+}

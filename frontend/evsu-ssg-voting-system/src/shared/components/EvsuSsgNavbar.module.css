@@ -1,0 +1,116 @@
+.navbar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  padding: 0 32px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  border-left: 4px solid #cc1122;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.titles {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1px;
+  min-width: 0;
+}
+
+.primary {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.primaryShort {
+  display: none;
+}
+
+.secondary {
+  font-family: sans-serif;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #cc1122;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
+
+.compact .primary {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 420px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 16px;
+  }
+
+  .primaryFull {
+    display: none;
+  }
+
+  .primaryShort {
+    display: inline;
+  }
+
+  .compact .primary {
+    max-width: none;
+    font-size: 14px;
+  }
+
+  .secondary {
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 16px;
+    height: 56px;
+  }
+
+  .logo {
+    width: 34px;
+    height: 34px;
+  }
+
+  .compact .primary {
+    font-size: 12.5px;
+  }
+
+  .secondary {
+    font-size: 9.5px;
+  }
+}
